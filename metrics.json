@@ -1,0 +1,93 @@
+[
+  {
+    "scenario": "static",
+    "status": "goal_reached",
+    "moves": 38,
+    "observations": 39,
+    "planning_calls": 39,
+    "route_changes": 0,
+    "dynamic_inserted": false,
+    "collisions": 0,
+    "guard_stops": 0,
+    "precision": 1.0,
+    "recall": 1.0
+  },
+  {
+    "scenario": "corridor",
+    "status": "goal_reached",
+    "moves": 60,
+    "observations": 61,
+    "planning_calls": 61,
+    "route_changes": 0,
+    "dynamic_inserted": false,
+    "collisions": 0,
+    "guard_stops": 0,
+    "precision": 1.0,
+    "recall": 1.0
+  },
+  {
+    "scenario": "noisy",
+    "status": "goal_reached",
+    "moves": 38,
+    "observations": 39,
+    "planning_calls": 39,
+    "route_changes": 0,
+    "dynamic_inserted": false,
+    "collisions": 0,
+    "guard_stops": 0,
+    "precision": 1.0,
+    "recall": 1.0
+  },
+  {
+    "scenario": "dynamic",
+    "status": "goal_reached",
+    "moves": 42,
+    "observations": 43,
+    "planning_calls": 43,
+    "route_changes": 1,
+    "dynamic_inserted": true,
+    "collisions": 0,
+    "guard_stops": 0,
+    "precision": 1.0,
+    "recall": 1.0
+  },
+  {
+    "scenario": "blocked",
+    "status": "no_safe_path",
+    "moves": 0,
+    "observations": 1,
+    "planning_calls": 1,
+    "route_changes": 0,
+    "dynamic_inserted": false,
+    "collisions": 0,
+    "guard_stops": 0,
+    "precision": 1.0,
+    "recall": 1.0
+  },
+  {
+    "scenario": "blocked_goal",
+    "status": "no_safe_path",
+    "moves": 0,
+    "observations": 1,
+    "planning_calls": 1,
+    "route_changes": 0,
+    "dynamic_inserted": false,
+    "collisions": 0,
+    "guard_stops": 0,
+    "precision": 1.0,
+    "recall": 1.0
+  },
+  {
+    "scenario": "dropout",
+    "status": "sensor_stop",
+    "moves": 7,
+    "observations": 7,
+    "planning_calls": 7,
+    "route_changes": 0,
+    "dynamic_inserted": false,
+    "collisions": 0,
+    "guard_stops": 0,
+    "precision": 1.0,
+    "recall": 1.0
+  }
+]

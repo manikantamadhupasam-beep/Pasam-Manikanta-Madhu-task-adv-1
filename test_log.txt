@@ -1,0 +1,19 @@
+test_all_routes (test_navigation.NavigationTests.test_all_routes) ... ok
+test_ambiguous (test_navigation.NavigationTests.test_ambiguous) ... ok
+test_blocked (test_navigation.NavigationTests.test_blocked) ... ok
+test_blocked_goal (test_navigation.NavigationTests.test_blocked_goal) ... ok
+test_dropout (test_navigation.NavigationTests.test_dropout) ... ok
+test_dynamic_replanning (test_navigation.NavigationTests.test_dynamic_replanning) ... ok
+test_guard (test_navigation.NavigationTests.test_guard) ... ok
+test_inflation (test_navigation.NavigationTests.test_inflation) ... ok
+test_invalid_coordinates (test_navigation.NavigationTests.test_invalid_coordinates) ... ok
+test_invalid_frame (test_navigation.NavigationTests.test_invalid_frame) ... ok
+test_noise (test_navigation.NavigationTests.test_noise) ... ok
+test_perception (test_navigation.NavigationTests.test_perception) ... ok
+test_shortest_path (test_navigation.NavigationTests.test_shortest_path) ... ok
+test_step_limit (test_navigation.NavigationTests.test_step_limit) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.217s
+
+OK

@@ -1,0 +1,8 @@
+scenario,status,moves,observations,planning_calls,route_changes,dynamic_inserted,collisions,guard_stops,precision,recall
+static,goal_reached,38,39,39,0,False,0,0,1.0,1.0
+corridor,goal_reached,60,61,61,0,False,0,0,1.0,1.0
+noisy,goal_reached,38,39,39,0,False,0,0,1.0,1.0
+dynamic,goal_reached,42,43,43,1,True,0,0,1.0,1.0
+blocked,no_safe_path,0,1,1,0,False,0,0,1.0,1.0
+blocked_goal,no_safe_path,0,1,1,0,False,0,0,1.0,1.0
+dropout,sensor_stop,7,7,7,0,False,0,0,1.0,1.0
